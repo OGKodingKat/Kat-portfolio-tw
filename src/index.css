@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.sticky-card {
+  clip-path: polygon(
+    0 0, 100% 0, 100% 90%, 95% 100%, 0 100%
+  ); /* subtle torn edge at bottom right */
+  transition: transform 0.3s;
+}
+
+.sticky-card:hover {
+  transform: rotate(0deg) scale(1.05); /* straighten + pop on hover */
+}
