@@ -87,7 +87,7 @@ export default function App() {
             <h3 className="text-xl font-bold mb-4">Qualifications & Skills</h3>
             <p className="text-gray-900 mb-2"><strong>OS:</strong> Windows, macOS, Linux, Android, iOS</p>
             <p className="text-gray-900 mb-2"><strong>Networking:</strong> TCP/IP, DNS, DHCP, VPNs, Firewalls</p>
-            <p className="text-gray-900 mb-2"><strong>Languages & Tools:</strong> HTML, CSS, JS, SQL, Python, Git/GitHub</p>
+            <p className="text-gray-900 mb-2"><strong>Languages & Tools:</strong> HTML, CSS, JS, SQL, Python, TailwindCSS, Git/GitHub, AWS</p>
             <p className="text-gray-900"><strong>Front-End:</strong> HTML, CSS, JS, React.js</p>
           </div>
 
@@ -178,7 +178,7 @@ export default function App() {
           <a href="mailto:adriane.sullivan.dev@gmail.com" className="text-gray-900 hover:text-pink-400 font-semibold">
             adriane.sullivan.dev@gmail.com
           </a>
-          <a href="https://github.com/yourusername" target="_blank" rel="noreferrer" className="text-gray-900 hover:text-pink-400 font-semibold">
+          <a href="https://github.com/OGKodingKat" target="_blank" rel="noreferrer" className="text-gray-900 hover:text-pink-400 font-semibold">
             GitHub
           </a>
           <span className="text-gray-900">(512)-985-1344 | Copperas Cove, TX</span>
